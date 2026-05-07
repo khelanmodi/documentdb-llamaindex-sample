@@ -1,0 +1,7 @@
+jupyter>=1.1.1
+llama-index>=0.12.0
+llama-index-vector-stores-azurecosmosmongo>=0.8.0
+llama-index-llms-openai>=0.3.0
+llama-index-embeddings-openai>=0.3.0
+pymongo>=4.9.0
+python-dotenv>=1.0.1
